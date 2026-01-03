@@ -1,2 +1,17 @@
 # pure-html-embedding-media
-Site criado para demonstrar o uso de tags de mídia em HTML, incluindo iframes, links direcionados, imagens, aúdio  e vídeo.
+Documento HTML puro, sem CSS e JavaScript, que demonstra as principais tags de mídia.
+
+## Objetivo
+Demonstrar o uso de tags de mídia em HTML, principalmente:
+- `iframe`
+- `img`
+- `audio`
+- `video`
+
+## Tecnologias
+- HTML
+
+## Observações
+Projeto criado para fins de estudo.
+
+
